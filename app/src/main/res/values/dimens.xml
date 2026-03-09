@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Отступы между кнопками -->
+    <dimen name="button_margin">4dp</dimen>
+    <!-- Размер текста для цифр -->
+    <dimen name="button_text_size">48sp</dimen>
+    <!-- Размер текста в поле вывода -->
+    <dimen name="display_text_size">100sp</dimen>
+</resources>

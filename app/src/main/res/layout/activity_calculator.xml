@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Calculator">
+
+    <EditText
+        android:id="@+id/display"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="bottom|end"
+        android:inputType="none"
+        android:padding="16dp"
+        android:text="@string/digit_0"
+        android:textSize="@dimen/display_text_size"
+
+        android:background="#000000"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#FFFFFF"
+
+        app:layout_constraintHeight_default="percent"
+        app:layout_constraintHeight_percent="0.3"
+
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <GridLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:columnCount="4"
+        android:rowCount="5"
+        app:layout_constraintTop_toBottomOf="@id/display"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <android.widget.Button
+            android:id="@+id/op_clear"
+            android:text="@string/op_clear"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+
+        <android.widget.Button
+            android:id="@+id/op_plus_minus"
+            android:text="@string/op_plus_minus"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+
+        <android.widget.Button
+            android:id="@+id/op_percent"
+            android:text="@string/op_percent"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0"/>
+        <android.widget.Button
+            android:id="@+id/op_division"
+            android:text="@string/op_division"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:background="@drawable/btn_op_selector"
+            android:textSize="@dimen/button_text_size"
+            android:textColor="#FFFFFF" />
+
+
+        <android.widget.Button
+            android:id="@+id/digit_7"
+            android:text="@string/digit_7"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+
+        <android.widget.Button
+            android:id="@+id/digit_8"
+            android:text="@string/digit_8"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+        <android.widget.Button
+            android:id="@+id/digit_9"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@drawable/btn_selector"
+            android:text="@string/digit_9"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+
+
+        <android.widget.Button
+            android:id="@+id/op_multiplication"
+            android:text="@string/op_multiplication"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_op_selector"
+            android:textSize="@dimen/button_text_size"
+            android:textColor="#FFFFFF" /> <!-- Белый текст на красном фоне -->
+        <android.widget.Button
+            android:id="@+id/digit_4"
+            android:text="@string/digit_4"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+        <android.widget.Button
+            android:id="@+id/digit_5"
+            android:text="@string/digit_5"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:backgroundTint="#E0E0E0" />
+        <android.widget.Button
+            android:id="@+id/digit_6"
+            android:text="@string/digit_6"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+        <android.widget.Button
+            android:id="@+id/op_minus"
+            android:text="@string/op_minus"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_op_selector"
+            android:textSize="@dimen/button_text_size"
+            android:textColor="#FFFFFF" /> <!-- Белый текст на красном фоне -->
+
+
+        <android.widget.Button
+            android:id="@+id/digit_1"
+            android:text="@string/digit_1"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+        <android.widget.Button
+            android:id="@+id/digit_2"
+            android:text="@string/digit_2"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+
+        <android.widget.Button
+            android:id="@+id/digit_3"
+            android:text="@string/digit_3"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+
+        <android.widget.Button
+            android:id="@+id/op_plus"
+            android:text="@string/op_plus"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_op_selector"
+            android:textSize="@dimen/button_text_size"
+            android:textColor="#FFFFFF" /> <!-- Белый текст на красном фоне -->
+        <android.widget.Button
+            android:id="@+id/digit_0"
+            android:text="@string/digit_0"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="2"
+            android:layout_columnSpan="2"
+            android:layout_rowWeight="1"
+            android:layout_margin="@dimen/button_margin"
+            android:textSize="@dimen/button_text_size"
+            android:background="@drawable/btn_selector"
+            android:backgroundTint="#E0E0E0" />
+
+
+        <android.widget.Button
+            android:id="@+id/op_dot"
+            android:text="@string/op_dot"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:background="@drawable/btn_selector"
+            android:textSize="@dimen/button_text_size"
+            android:backgroundTint="#E0E0E0" />
+        <android.widget.Button
+            android:id="@+id/op_equal"
+            android:text="@string/op_equal"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:textSize="@dimen/button_text_size"
+            android:background="@drawable/btn_op_selector"
+        android:textColor="#FFFFFF" /> <!-- Белый текст на красном фоне -->
+
+    </GridLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
